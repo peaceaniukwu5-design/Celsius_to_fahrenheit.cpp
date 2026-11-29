@@ -1,0 +1,17 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    double celsius, fahrenheit;
+
+    cout << "Enter temperature in Celsius: ";
+    cin >> celsius;
+
+    // Formula: F = (C * 9.0 / 5.0) + 32.0
+    fahrenheit = (celsius * 9.0 / 5.0) + 32.0;
+
+    cout << celsius << " °C = " << fahrenheit << " °F" << endl;
+
+    return 0;
+}
